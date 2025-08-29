@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RBH Guit - Portfolio Henrique e Juliano Style</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:wght@400;700&display=swap');
+
+  body {
+    margin: 0;
+    font-family: 'Roboto', sans-serif;
+    background: #fff7f0;
+    color: #4b2e1e;
+  }
+
+  header {
+    background: #d1495b;
+    color: #fff;
+    padding: 2rem;
+    text-align: center;
+    font-family: 'Pacifico', cursive;
+    font-size: 2.8rem;
+    letter-spacing: 2px;
+    border-bottom: 6px solid #f4a261;
+  }
+
+  header span {
+    color: #f4a261;
+  }
+
+  main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+  }
+
+  section {
+    margin-bottom: 3rem;
+  }
+
+  h2 {
+    border-bottom: 3px solid #d1495b;
+    padding-bottom: 0.3rem;
+    font-family: 'Pacifico', cursive;
+    font-size: 2rem;
+    color: #b03a4e;
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-top: 0.5rem;
+  }
+
+  /* Portfolio grid */
+  .portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(260px,1fr));
+    gap: 1.2rem;
+  }
+
+  .portfolio-item {
+    border: 3px solid #f4a261;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(209,73,91,0.3);
+    transition: transform 0.3s ease;
+  }
+  .portfolio-item:hover {
+    transform: scale(1.05);
+  }
+
+  .portfolio-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+  }
+
+  .portfolio-item .caption {
+    padding: 0.7rem 1rem;
+    background: #fff7f0;
+    font-weight: bold;
+    text-align: center;
+    color: #b03a4e;
+  }
+
+  /* Contato */
+  .contact-info {
+    font-size: 1.1rem;
+  }
+
+  .btn-music {
+    display: inline-block;
+    margin-top: 1rem;
+    background: #d1495b;
+    color: white;
+    border: none;
+    padding: 0.7rem 1.6rem;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-family: 'Pacifico',
